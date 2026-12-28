@@ -2,6 +2,8 @@
 
 Two-player Pong built with Python's Turtle module, as a high school culminating project (May 2024).
 
+**[Portfolio write-up](https://dashdamirovmurad.com/projects.html#pong)** on my website.
+
 | Title screen | In play |
 |---|---|
 | ![Title screen](docs/pong-title.png) | ![A rally](docs/pong-game.png) |
